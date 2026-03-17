@@ -1,0 +1,24 @@
+{
+    "target": "Wellbeing_Index",
+    "model_type": "StackingRegressor",
+    "base_models": [
+        "RandomForestRegressor",
+        "GradientBoostingRegressor",
+        "ExtraTreesRegressor"
+    ],
+    "meta_model": "Ridge",
+    "stacking_cv": 5,
+    "mae": 0.06102327775675761,
+    "rmse": 0.08205835354198299,
+    "r2": 0.9956057346925041,
+    "burnout_rule": {
+        "Low": "Wellbeing_Index >= 7.0",
+        "Medium": "4.0 <= Wellbeing_Index < 7.0",
+        "High": "Wellbeing_Index < 4.0"
+    },
+    "predicted_burnout_distribution_on_test": {
+        "High": 1099,
+        "Medium": 890,
+        "Low": 11
+    }
+}
